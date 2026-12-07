@@ -14,7 +14,7 @@ jobs:
       contents: read
       pull-requests: write
       checks: write
-    uses: BlindfoldedSurgery/actions-meta/.github/workflows/required.yml@v2
+    uses: BlindfoldedSurgery/actions-meta/.github/workflows/required.yml@v3
 
   test:
     name: Test
